@@ -41,7 +41,7 @@ library(viridis)
 edit_distances <- read.table('${prefix}_edit_distances.txt', header = FALSE)
 colnames(edit_distances) <- c('EditDistance')
 
-# Create a histogram of edit distances
+# Create a barplot of edit distances
 p <- ggplot(edit_distances, aes(x = EditDistance, fill = factor(EditDistance))) +
     geom_bar() +
     theme_minimal() +
